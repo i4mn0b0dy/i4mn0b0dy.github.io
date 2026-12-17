@@ -1,0 +1,16 @@
+{
+  "client_id": "https://i4mn0b0dy.github.io/koltseg-lightyear/lightyear-client.json",
+  "client_name": "Családi költségkövető (saját üzemeltetésű)",
+  "redirect_uris": [
+    "https://mrthegreat-desktop.tailfbe218.ts.net:8765/lightyear/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "account:read"
+}
